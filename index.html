@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="uz-Cyrl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Севинч & Нодирбек — Куёв томони таклифномаси</title>
+  <meta name="description" content="Севинч ва Нодирбекнинг тўй таклифномаси. Куёв томонидан таклиф." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:wght@500;600;700&family=Great+Vibes&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="petals"></canvas>
+  <audio id="bgMusic" src="assets/music.mp3" preload="auto" loop></audio>
+
+  <button class="music-btn" id="musicBtn" type="button" aria-label="Мусиқани ёқиш">
+    <span class="eq"><i></i><i></i><i></i></span>
+    <span>Мусика</span>
+  </button>
+
+  <div class="envelope-screen" id="envelopeScreen">
+    <div class="seal-glow"></div>
+    <button class="envelope" id="envelope" type="button" aria-label="Таклифномани очиш">
+      <div class="envelope-back"></div>
+      <div class="letter-preview">
+        <em>Тўй таклифномаси</em>
+        <b>Нодирбек <i>&</i><br />Севинч</b>
+      </div>
+      <div class="left-fold"></div>
+      <div class="right-fold"></div>
+      <div class="bottom-fold"></div>
+      <div class="top-fold"></div>
+      <div class="seal"><span>NS</span></div>
+      <div class="sparkles"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </button>
+  </div>
+
+  <main class="site-content" id="siteContent">
+    <section class="hero section">
+      <div class="hero-bg"><img src="assets/groom-bg.jpg" alt="Келин ва куёв сурати" /></div>
+      <div class="hero-shade"></div>
+
+      <div class="hero-card reveal">
+        <p class="eyebrow">Бисмиллаҳир роҳманир роҳийм</p>
+        <h1 class="couple-names">Нодирбек <i>&</i> Севинч</h1>
+        <div class="gold-line"></div>
+        <p class="intro">Ҳурматли азизлар, сизларни фарзандларимиз никоҳ тўйи муносабати билан бўлиб ўтадиган файзли ва қувончли оқшомимизга таклиф этамиз.</p>
+        <a href="#details" class="scroll-chip">Таклифномани кўриш</a>
+      </div>
+
+      <div class="wedding-date reveal delay-1" aria-label="29 июль 2026 соат 20:00">
+        <div class="date-top"><span></span><p>ТЎЙ САНАСИ</p><span></span></div>
+        <div class="date-number">29</div>
+        <div class="date-bottom">
+          <h3>ИЮЛЬ 2026</h3>
+          <div class="time"><span></span><strong>20:00</strong><span></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section statement-section reveal">
+      <article class="statement-card">
+        <p class="eyebrow">Куёв томонидан</p>
+        <h2>Оиламиз қувончига сиз азизларни ҳамроҳ бўлишга чорлаймиз.</h2>
+        <p>Бу кеча — дуолар, ҳурмат, меҳр ва оилавий бахтга бағишланган муборак оқшом. Ташрифингиз биз учун катта ҳурмат ва унутилмас хотира бўлади.</p>
+      </article>
+    </section>
+
+    <section class="photo-section section">
+      <figure class="photo-frame reveal">
+        <img src="assets/groom-bg.jpg" alt="Келин ва куёв" />
+      </figure>
+      <div class="photo-copy reveal delay-1">
+        <p class="eyebrow">Муҳаббат ва садоқат</p>
+        <h2>Бахтли ҳаёт сари қўйилаётган илк қадам</h2>
+        <p>Сизнинг дуоингиз ва эзгу тилакларингиз бу муборак кунга янада файз ва барака бағишлайди.</p>
+      </div>
+    </section>
+
+    <section class="details section" id="details">
+      <article class="detail-card reveal">
+        <span>Сана</span>
+        <h3>29.07.2026</h3>
+        <p>Чоршанба куни файзли тўй маросими бўлиб ўтади.</p>
+      </article>
+      <article class="detail-card reveal delay-1">
+        <span>Вақт</span>
+        <h3>20:00</h3>
+        <p>Маросим бошланишидан олдин ташриф буюришингизни сўраймиз.</p>
+      </article>
+      <article class="detail-card reveal delay-2">
+        <span>Манзил</span>
+        <h3>«Салтанат» тўйхонаси</h3>
+        <p>Сайрам, Шымкент. Сизни тантанали оқшомимизда кутамиз.</p>
+      </article>
+    </section>
+
+    <section class="section location-section" id="location">
+      <article class="location-card reveal">
+        <div class="map-copy">
+          <p class="eyebrow">Манзил</p>
+          <h2>«Салтанат» тўйхонаси</h2>
+          <p class="location-text">
+            <strong>Место проведения:</strong><br />
+            «Салтанат» тўйхонаси<br />
+            <strong>Сана ва вақт:</strong> 29 июль 2026, 20:00
+          </p>
+          <div class="map-actions">
+            <a class="btn primary glow-btn" href="https://maps.app.goo.gl/SG1ZPov6kbk6Grbw7" target="_blank" rel="noopener noreferrer">Google Maps</a>
+            <a class="btn secondary" href="https://go.2gis.com/UIxtX" target="_blank" rel="noopener noreferrer">2ГИС</a>
+          </div>
+        </div>
+        <div class="map-frame reveal delay-1">
+          <iframe
+            title="Салтанат тўйхонаси харитаси"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3225.066813455886!2d69.76081597220421!3d42.29150063541991!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38a8e1181af3fc7f%3A0xaa60b48558c12811!2z0KHQsNC70YLQsNC90LDRgg!5e1!3m2!1sru!2skz!4v1783658683687!5m2!1sru!2skz"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </article>
+    </section>
+
+    <section class="countdown-section section reveal">
+      <p class="eyebrow">Тўйгача қолган вақт</p>
+      <h2>Интизорлик билан кутамиз</h2>
+      <div class="countdown" id="countdown">
+        <div><strong id="days">00</strong><span>Кун</span></div>
+        <div><strong id="hours">00</strong><span>Соат</span></div>
+        <div><strong id="minutes">00</strong><span>Дақиқа</span></div>
+        <div><strong id="seconds">00</strong><span>Сония</span></div>
+      </div>
+    </section>
+
+    <section class="family section reveal">
+      <p class="eyebrow">Таклиф этувчи оила</p>
+      <h2>Ҳурмат ва эҳтиром ила<br />Комилжон ўғли Хамид Худайбергановлар оиласи</h2>
+      <p>Азиз меҳмонимиз, қувончли кунимизда сиз билан бирга бўлиш биз учун шарафдир.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
